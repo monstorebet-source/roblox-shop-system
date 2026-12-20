@@ -1,6 +1,6 @@
 --[[
 	ShopServer  (Script)  ->  ServerScriptService
-	Edited by: ?Monstor_ebet?
+	by ?Monstor_ebet?
 
 	- Loads / saves coins, owned items and the equipped item with DataStore
 	- Validates every purchase and equip on the server (the client is never trusted)

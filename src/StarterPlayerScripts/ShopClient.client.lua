@@ -1,6 +1,6 @@
 --[[
 	ShopClient  (LocalScript)  ->  StarterPlayer > StarterPlayerScripts
-	Edited by: ?Monstor_ebet?
+	by ?Monstor_ebet?
 
 	Builds the whole shop UI from code (nothing to set up by hand):
 	- coin counter with count-up animation + Shop button

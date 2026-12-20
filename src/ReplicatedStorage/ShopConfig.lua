@@ -1,6 +1,6 @@
 --[[
 	ShopConfig  (ModuleScript)  ->  ReplicatedStorage
-	Edited by: ?Monstor_ebet?
+	by ?Monstor_ebet?
 
 	All shop settings in one place. Add a new item by adding one line to Items.
 ]]
