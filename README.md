@@ -2,6 +2,12 @@
 
 A ready-to-use shop for Roblox games: in-game currency, a trail shop with an inventory, DataStore saving and a full animated UI built from code. Written in Luau.
 
+## Demo
+
+[![Roblox Shop System demo](https://img.youtube.com/vi/BnRIO0o9rC8/maxresdefault.jpg)](https://youtu.be/BnRIO0o9rC8)
+
+▶ Watch on YouTube: https://youtu.be/BnRIO0o9rC8
+
 ## Features
 
 **Server (secure)**
