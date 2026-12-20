@@ -1,0 +1,17 @@
+{
+  "name": "roblox-shop-system",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "ShopConfig": { "$path": "src/ReplicatedStorage/ShopConfig.lua" }
+    },
+    "ServerScriptService": {
+      "ShopServer": { "$path": "src/ServerScriptService/ShopServer.server.lua" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "ShopClient": { "$path": "src/StarterPlayerScripts/ShopClient.client.lua" }
+      }
+    }
+  }
+}
